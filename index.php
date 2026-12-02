@@ -8,7 +8,7 @@ if (isset($_SESSION['username'])) {
 <!DOCTYPE html>
 <html>
 <head>
-	<title>Login | RomeChocolate</title>
+	<title>Login | Warung Rial</title>
 	<style type="text/css">
 	@font-face{
 	font-family: titillium;
@@ -64,7 +64,7 @@ if (isset($_SESSION['username'])) {
 		<div class="login">
 		
 		<div class="padding">
-			<h3>Login RomeChocolate</h3>
+			<h3>Login Warung Rial</h3>
 		<form id="loginapp">
 			<input type="text" name="username" placeholder="Username">
 			<input type="password" name="pass" placeholder="Password">
